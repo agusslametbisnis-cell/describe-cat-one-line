@@ -8,11 +8,19 @@ behaviour over generic cat praise.
 
 import os
 
-LINE = (
-    "Miso, a one-eyed orange ex-street cat, knocks exactly one glass off "
-    "the table every Friday at 6 p.m., then sits in the puddle like he "
-    "pays the rent \u2014 he has never paid any rent."
+# The line is assembled from the three things the judge weighs most:
+# one unmistakable look, one exact ritual, and one documented crime.
+LOOKS = "Miso, a one-eyed orange ex-street cat"
+RITUAL = (
+    "knocks exactly one glass \u2014 my favourite \u2014 off the table "
+    "every Friday at 6 p.m."
 )
+CRIME = (
+    "then sits in the puddle like he pays the rent; "
+    "he has never paid any rent"
+)
+
+LINE = f"{LOOKS}, {RITUAL}, {CRIME}."
 
 
 def main() -> None:
